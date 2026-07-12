@@ -1,0 +1,164 @@
+
+**** 03/16/26 17:36:45 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-week3_3"  [ C:\Cadence\SPB_17.2\week3_3-PSpiceFiles\SCHEMATIC1\week3_3.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "week3_3.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 1s 0 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source WEEK3_3
+R_R1         N00101 N00151  1k TC=0,0 
+R_R2         N00151 N00230  20k TC=0,0 
+V_V1         N00101 0  
++SIN 0 0.5mV 1k 0 0 0
+X_U1         0 N00151 V+ V- N00230 uA741
+
+**** RESUMING week3_3.cir ****
+.END
+
+**** 03/16/26 17:36:45 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-week3_3"  [ C:\Cadence\SPB_17.2\week3_3-PSpiceFiles\SCHEMATIC1\week3_3.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.dx         X_U1.dy         
+          IS  800.000000E-18  800.000000E-18 
+          RS    1               1.000000E-03 
+         CJO                   10.000000E-12 
+
+
+**** 03/16/26 17:36:45 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-week3_3"  [ C:\Cadence\SPB_17.2\week3_3-PSpiceFiles\SCHEMATIC1\week3_3.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.qx         
+               NPN             
+       LEVEL    1            
+          IS  800.000000E-18 
+          BF   93.75         
+          NF    1            
+          BR    1            
+          NR    1            
+         ISS    0            
+          RE    0            
+          RC    0            
+         CJE    0            
+         VJE     .75         
+         CJC    0            
+         VJC     .75         
+         MJC     .33         
+        XCJC    1            
+         CJS    0            
+         VJS     .75         
+          KF    0            
+          AF    1            
+          CN    2.42         
+           D     .87         
+
+
+**** 03/16/26 17:36:45 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-week3_3"  [ C:\Cadence\SPB_17.2\week3_3-PSpiceFiles\SCHEMATIC1\week3_3.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(   V+)     .3570  (   V-)    -.3529  (N00101)    0.0000 (N00151) 19.42E-06     
+
+(N00230)     .0020 (X_U1.6) 1.945E-06 (X_U1.7)     .0020 (X_U1.8)     .0020     
+
+(X_U1.9)    0.0000 (X_U1.10)    -.6077                   (X_U1.11)     .3174    
+
+(X_U1.12)     .3174                   (X_U1.13)    -.5938                       
+
+(X_U1.14)    -.5938                   (X_U1.53)    -.6430                       
+
+(X_U1.54)     .6471                   (X_U1.90)-106.5E-06                       
+
+(X_U1.91)   40.0000                   (X_U1.92)  -40.0000                       
+
+(X_U1.99)     .0021                   
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1         1.942E-08
+    X_U1.vb      1.945E-11
+    X_U1.vc     -5.405E-05
+    X_U1.ve     -5.426E-05
+    X_U1.vlim   -1.065E-07
+    X_U1.vlp    -4.000E-11
+    X_U1.vln    -4.000E-11
+
+    TOTAL POWER DISSIPATION   1.08E-04  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 03/16/26 17:36:45 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-week3_3"  [ C:\Cadence\SPB_17.2\week3_3-PSpiceFiles\SCHEMATIC1\week3_3.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =        1.08
+

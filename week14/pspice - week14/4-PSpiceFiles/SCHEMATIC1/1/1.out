@@ -1,0 +1,184 @@
+
+**** 06/07/26 21:15:08 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-1"  [ C:\Cadence\Pspiceproject\week14\4-PSpiceFiles\SCHEMATIC1\1.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "1.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.AC DEC 100 100 100k
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source 4
+V_V1         N017140 0 15v
+X_U1         0 N01848 N017140 N017643 N01796 uA741
+R_R2         N018361 N01848  47k TC=0,0 
+R_R1         N01848 N01796  100k TC=0,0 
+C_C1         N018361 N02130  0.0033u  TC=0,0 
+V_V2         0 N017643 15v
+V_V6         M_UN0001 0  
++SIN 0 0.5 10k 0 0 0
+V_V5         M_UN0002 0  
++SIN 0 0.5 1k 0 0 0
+V_V7         M_UN0003 0  
++SIN 0 0.5 100k 0 0 0
+V_V8         N02130 0  
++SIN 0 0.5 100 0 0 0
+
+**** RESUMING 1.cir ****
+.END
+
+**** 06/07/26 21:15:08 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-1"  [ C:\Cadence\Pspiceproject\week14\4-PSpiceFiles\SCHEMATIC1\1.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.dx         X_U1.dy         
+          IS  800.000000E-18  800.000000E-18 
+          RS    1               1.000000E-03 
+         CJO                   10.000000E-12 
+
+
+**** 06/07/26 21:15:08 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-1"  [ C:\Cadence\Pspiceproject\week14\4-PSpiceFiles\SCHEMATIC1\1.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.qx         
+               NPN             
+       LEVEL    1            
+          IS  800.000000E-18 
+          BF   93.75         
+          NF    1            
+          BR    1            
+          NR    1            
+         ISS    0            
+          RE    0            
+          RC    0            
+         CJE    0            
+         VJE     .75         
+         CJC    0            
+         VJC     .75         
+         MJC     .33         
+        XCJC    1            
+         CJS    0            
+         VJS     .75         
+          KF    0            
+          AF    1            
+          CN    2.42         
+           D     .87         
+
+
+**** 06/07/26 21:15:08 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-1"  [ C:\Cadence\Pspiceproject\week14\4-PSpiceFiles\SCHEMATIC1\1.sim ] 
+
+
+ ****     SMALL SIGNAL BIAS SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N01796)     .0080 (N01848) 19.21E-06 (N02130)    0.0000 (X_U1.6)-755.0E-09     
+
+(X_U1.7)     .0080 (X_U1.8)     .0080 (X_U1.9)    0.0000 (N017140)   15.0000    
+
+(N017643)  -15.0000                   (N018361) 19.21E-06                       
+
+(X_U1.10)    -.6077                   (X_U1.11)   14.9600                       
+
+(X_U1.12)   14.9600                   (X_U1.13)    -.5938                       
+
+(X_U1.14)    -.5938                   (X_U1.53)   14.0000                       
+
+(X_U1.54)  -14.0000                   (X_U1.90) 79.76E-06                       
+
+(X_U1.91)   40.0000                   (X_U1.92)  -40.0000                       
+
+(X_U1.99)    0.0000                   (M_UN0001)    0.0000                      
+
+(M_UN0002)    0.0000                  (M_UN0003)    0.0000                  
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -1.667E-03
+    V_V2        -1.667E-03
+    V_V6         0.000E+00
+    V_V5         0.000E+00
+    V_V7         0.000E+00
+    V_V8         0.000E+00
+    X_U1.vb     -7.550E-12
+    X_U1.vc      1.399E-11
+    X_U1.ve      1.593E-11
+    X_U1.vlim    7.976E-08
+    X_U1.vlp    -4.000E-11
+    X_U1.vln    -4.000E-11
+
+    TOTAL POWER DISSIPATION   5.00E-02  WATTS
+
+
+WARNING(ORPSIM-15193): No AC sources -- AC Sweep ignored
+
+
+          JOB CONCLUDED
+
+**** 06/07/26 21:15:08 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-1"  [ C:\Cadence\Pspiceproject\week14\4-PSpiceFiles\SCHEMATIC1\1.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .20
+

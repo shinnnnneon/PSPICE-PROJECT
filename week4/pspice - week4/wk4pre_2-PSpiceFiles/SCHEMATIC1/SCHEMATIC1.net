@@ -1,0 +1,11 @@
+* source WK4PRE_2
+R_R1         N00333 N00309  100 TC=0,0 
+R_R2         N00309 N00285  470 TC=0,0 
+R_R3         N00309 N00285  560 TC=0,0 
+R_R4         N00285 N00253  100 TC=0,0 
+R_R6         N00253 N00223  330 TC=0,0 
+R_R5         N00253 N00223  330 TC=0,0 
+R_R7         N00253 N00223  330 TC=0,0 
+R_R8         N00223 0  1k TC=0,0 
+V_V1         N00333 N01662 15v
+X_U2         N01662 0 Sw_tOpen PARAMS: tOpen=0 ttran=1u Rclosed=0.01 Ropen=1Meg

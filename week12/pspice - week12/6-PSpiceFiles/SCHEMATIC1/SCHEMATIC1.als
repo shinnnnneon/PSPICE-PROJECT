@@ -1,0 +1,6 @@
+.ALIASES
+R_R1            R1(1=N02344 2=N02356 ) CN @6.SCHEMATIC1(sch_1):INS2454@ANALOG.R.Normal(chips)
+L_L1            L1(1=0 2=N02356 ) CN @6.SCHEMATIC1(sch_1):INS2366@ANALOG.L.Normal(chips)
+C_C1            C1(1=N02356 2=0 ) CN @6.SCHEMATIC1(sch_1):INS2394@ANALOG.C.Normal(chips)
+V_V1            V1(+=N02344 -=0 ) CN @6.SCHEMATIC1(sch_1):INS2699@SOURCE.VSIN.Normal(chips)
+.ENDALIASES

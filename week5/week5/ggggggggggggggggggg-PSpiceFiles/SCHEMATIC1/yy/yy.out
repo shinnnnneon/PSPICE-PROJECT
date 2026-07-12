@@ -1,0 +1,89 @@
+
+**** 03/30/26 04:07:03 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-yy"  [ C:\Cadence\Pspiceproject\week5\ggggggggggggggggggg-PSpiceFiles\SCHEMATIC1\yy.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "yy.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 1000ns 0 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source GGGGGGGGGGGGGGGGGGG
+V_V1         N00270 0 15v
+R_R         N00270 N00246  1k TC=0,0 
+R_R2         0 N00225  1k TC=0,0 
+R_RL         N00225 N00201  1.2k TC=0,0 
+R_R4         N00225 N00246  1k TC=0,0 
+R_R3         0 N00201  10k TC=0,0 
+R_R1         N00201 N00246  10k TC=0,0 
+
+**** RESUMING yy.cir ****
+.END
+
+**** 03/30/26 04:07:03 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-yy"  [ C:\Cadence\Pspiceproject\week5\ggggggggggggggggggg-PSpiceFiles\SCHEMATIC1\yy.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N00201)    4.8387 (N00225)    4.8387 (N00246)    9.6774 (N00270)   15.0000 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -5.323E-03
+
+    TOTAL POWER DISSIPATION   7.98E-02  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 03/30/26 04:07:03 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-yy"  [ C:\Cadence\Pspiceproject\week5\ggggggggggggggggggg-PSpiceFiles\SCHEMATIC1\yy.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .02
+

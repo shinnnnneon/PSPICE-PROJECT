@@ -1,0 +1,101 @@
+
+**** 03/16/26 17:49:59 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-week3_4"  [ C:\Cadence\SPB_17.2\week3_4-PSpiceFiles\SCHEMATIC1\week3_4.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "week3_4.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.STMLIB "../../../week3_4-PSpiceFiles/WEEK3_4.stl" 
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 4s 0 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source WEEK3_4
+R_R1         N00094 N00074  50 TC=0,0 
+R_R2         N00074 N00078  10k TC=0,0 
+R_R3         0 N00078  10k TC=0,0 
+C_C1         0 N00074  100U  TC=0,0 
+V_V1         N00094 0   STIMULUS=sin
+
+**** RESUMING week3_4.cir ****
+.END
+* C:\Cadence\SPB_17.2\week3_4-PSpiceFiles\WEEK3_4.stl written on Mon Mar 16 17:45:11 2026
+* by Stimulus Editor -- Lite Version 17.2.0
+;!Stimulus Get
+;! sin Analog
+;!Ok
+;!Plot Axis_Settings
+;!Xrange 0s 3s
+;!Yrange -30 30
+;!AutoUniverse
+;!XminRes 1ns
+;!YminRes 1n
+;!Ok
+.STIMULUS sin SIN( 0 30 4 0 3 0 )
+
+**** 03/16/26 17:49:59 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-week3_4"  [ C:\Cadence\SPB_17.2\week3_4-PSpiceFiles\SCHEMATIC1\week3_4.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N00074)    0.0000 (N00078)    0.0000 (N00094)    0.0000 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1         0.000E+00
+
+    TOTAL POWER DISSIPATION   0.00E+00  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 03/16/26 17:49:59 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-week3_4"  [ C:\Cadence\SPB_17.2\week3_4-PSpiceFiles\SCHEMATIC1\week3_4.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =        0.00
+

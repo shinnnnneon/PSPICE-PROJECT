@@ -1,0 +1,11 @@
+* source WK3MK
+R_R1         N00267 N00319  1k TC=0,0 
+R_R2         N00267 N00308  1k TC=0,0 
+R_R3         N00267 N00298  1k TC=0,0 
+L_L1         N00319 N00323  100uH  
+L_L2         N00308 N00312  100uH  
+L_L3         N00298 N00304  100uH  
+C_C1         N00323 0  1n  TC=0,0 
+C_C2         N00312 0  1n  TC=0,0 
+C_C3         N00304 0  1n  TC=0,0 
+V_V1         N00267 0 DC 0Vdc AC 1Vac 

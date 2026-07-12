@@ -1,0 +1,51 @@
+
+**** 03/30/26 03:42:22 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-h"  [ C:\Cadence\Pspiceproject\week5\hgf-PSpiceFiles\SCHEMATIC1\h.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "h.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 1000ns 0 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source HGF
+V_V1         N00124 N00142 0Vdc
+R_R1         N00142 N00124  15k TC=0,0 
+R_R3         N00344 N00135  3.3k TC=0,0 
+R_RL         N00142 N00135  1.2k TC=0,0 
+R_R5         N00142 N00344  10k TC=0,0 
+R_R6         N00124 N00344  5.1k TC=0,0 
+
+**** RESUMING h.cir ****
+.END
+
+ERROR(ORPSIM-15142): Node N00124 is floating
+
+ERROR(ORPSIM-15142): Node N00142 is floating
+
+ERROR(ORPSIM-15142): Node N00344 is floating
+
+ERROR(ORPSIM-15142): Node N00135 is floating
+

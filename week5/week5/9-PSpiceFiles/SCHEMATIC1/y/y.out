@@ -1,0 +1,89 @@
+
+**** 03/30/26 01:31:19 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-y"  [ C:\Cadence\Pspiceproject\week5\9-PSpiceFiles\SCHEMATIC1\y.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "y.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 3ms 0 0.01 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source 9
+R_R3         N03068 0  1.5k TC=0,0 
+R_R1         N03068 N03012  1k TC=0,0 
+V_V1         N03012 0  
++SIN 0 5v 1k 0 0 0
+R_R4         N03068 N03082  1k TC=0,0 
+R_R2         N03012 N03082  1k TC=0,0 
+R_Rx         0 N03082  1.5k TC=0,0 
+
+**** RESUMING y.cir ****
+.END
+
+**** 03/30/26 01:31:19 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-y"  [ C:\Cadence\Pspiceproject\week5\9-PSpiceFiles\SCHEMATIC1\y.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N03012)    0.0000 (N03068)    0.0000 (N03082)    0.0000 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1         0.000E+00
+
+    TOTAL POWER DISSIPATION   0.00E+00  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 03/30/26 01:31:19 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-y"  [ C:\Cadence\Pspiceproject\week5\9-PSpiceFiles\SCHEMATIC1\y.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =        0.00
+

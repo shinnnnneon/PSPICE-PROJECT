@@ -1,0 +1,122 @@
+
+**** 05/15/26 12:53:48 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-g"  [ c:\cadence\pspiceproject\week10\4-PSpiceFiles\SCHEMATIC1\g.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "g.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 0.5s 0 SKIPBP 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source 4
+X_U1         N02464 N02615 N02518 0 N02615 uA741
+X_U2         N02668 N02716 N023322 N023323 N02837 uA741
+R_R1         0 N02464  10k TC=0,0 
+R_R2         N02464 N02518  10k TC=0,0 
+R_R3         N02615 N02668  10k TC=0,0 
+R_R4         N02716 N02837  455.12 TC=0,0 
+R_R5         N02668 N02837  10k TC=0,0 
+V_V1         N02518 0 15v
+C_C1         N02615 N02716  1u  TC=0,0 
+V_V2         0 N023323 0Vdc
+V_V3         N023322 0 15v
+
+**** RESUMING g.cir ****
+.END
+
+**** 05/15/26 12:53:48 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-g"  [ c:\cadence\pspiceproject\week10\4-PSpiceFiles\SCHEMATIC1\g.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.dx         X_U1.dy         X_U2.dx         X_U2.dy         
+          IS  800.000000E-18  800.000000E-18  800.000000E-18  800.000000E-18 
+          RS    1               1.000000E-03    1               1.000000E-03 
+         CJO                   10.000000E-12                   10.000000E-12 
+
+
+**** 05/15/26 12:53:48 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-g"  [ c:\cadence\pspiceproject\week10\4-PSpiceFiles\SCHEMATIC1\g.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.qx         X_U2.qx         
+               NPN             NPN             
+       LEVEL    1               1            
+          IS  800.000000E-18  800.000000E-18 
+          BF   93.75           93.75         
+          NF    1               1            
+          BR    1               1            
+          NR    1               1            
+         ISS    0               0            
+          RE    0               0            
+          RC    0               0            
+         CJE    0               0            
+         VJE     .75             .75         
+         CJC    0               0            
+         VJC     .75             .75         
+         MJC     .33             .33         
+        XCJC    1               1            
+         CJS    0               0            
+         VJS     .75             .75         
+          KF    0               0            
+          AF    1               1            
+          CN    2.42            2.42         
+           D     .87             .87         
+
+
+
+          JOB CONCLUDED
+
+**** 05/15/26 12:53:48 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-g"  [ c:\cadence\pspiceproject\week10\4-PSpiceFiles\SCHEMATIC1\g.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =        9.58
+

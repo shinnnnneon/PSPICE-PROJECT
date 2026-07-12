@@ -1,0 +1,219 @@
+
+**** 05/11/26 12:34:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-j"  [ C:\Cadence\Pspiceproject\week10\4-PSpiceFiles\SCHEMATIC1\j.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "j.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 3ms 0 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source 4
+X_U1         N02464 N02615 N02518 0 N02615 uA741
+X_U2         N02668 N02716 N023322 N023323 N02837 uA741
+R_R1         0 N02464  10k TC=0,0 
+R_R2         N02464 N02518  10k TC=0,0 
+R_R3         N02615 N02668  10k TC=0,0 
+R_R4         N02716 N02837  420 TC=0,0 
+R_R5         N02668 N02837  10k TC=0,0 
+V_V1         N02518 0 15v
+C_C1         N02615 N02716  1u  TC=0,0 
+V_V2         0 N023323 0Vdc
+V_V3         N023322 0 15v
+X_U4         N02837 N02978 Sw_tOpen PARAMS: tOpen=0 ttran=1u Rclosed=0.01
++  Ropen=1Meg
+V_V4         N02978 0 9v
+
+**** RESUMING j.cir ****
+.END
+
+**** 05/11/26 12:34:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-j"  [ C:\Cadence\Pspiceproject\week10\4-PSpiceFiles\SCHEMATIC1\j.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.dx         X_U1.dy         X_U2.dx         X_U2.dy         
+          IS  800.000000E-18  800.000000E-18  800.000000E-18  800.000000E-18 
+          RS    1               1.000000E-03    1               1.000000E-03 
+         CJO                   10.000000E-12                   10.000000E-12 
+
+
+**** 05/11/26 12:34:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-j"  [ C:\Cadence\Pspiceproject\week10\4-PSpiceFiles\SCHEMATIC1\j.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.qx         X_U2.qx         
+               NPN             NPN             
+       LEVEL    1               1            
+          IS  800.000000E-18  800.000000E-18 
+          BF   93.75           93.75         
+          NF    1               1            
+          BR    1               1            
+          NR    1               1            
+         ISS    0               0            
+          RE    0               0            
+          RC    0               0            
+         CJE    0               0            
+         VJE     .75             .75         
+         CJC    0               0            
+         VJC     .75             .75         
+         MJC     .33             .33         
+        XCJC    1               1            
+         CJS    0               0            
+         VJS     .75             .75         
+          KF    0               0            
+          AF    1               1            
+          CN    2.42            2.42         
+           D     .87             .87         
+
+
+**** 05/11/26 12:34:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-j"  [ C:\Cadence\Pspiceproject\week10\4-PSpiceFiles\SCHEMATIC1\j.sim ] 
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U4.Smod       
+         RON     .01         
+        ROFF    1.000000E+06 
+         VON    1            
+        VOFF    0            
+
+
+**** 05/11/26 12:34:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-j"  [ C:\Cadence\Pspiceproject\week10\4-PSpiceFiles\SCHEMATIC1\j.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N02464)    7.4996 (N02518)   15.0000 (N02615)    7.4996 (N02668)    8.2496     
+
+(N02716)    8.9995 (N02837)    8.9996 (N02978)    9.0000 (X_U1.6) 1.109E-06     
+
+(X_U1.7)    7.4959 (X_U1.8)    7.4959 (X_U1.9)    0.0000 (X_U2.6)    1.5069     
+
+(X_U2.7)    6.9689 (X_U2.8)    6.9689 (X_U2.9)    0.0000 (X_U4.3)    1.0000     
+
+(N023322)   15.0000                   (N023323)    0.0000                       
+
+(X_U1.10)    6.8919                   (X_U1.11)   14.9600                       
+
+(X_U1.12)   14.9600                   (X_U1.13)    6.9058                       
+
+(X_U1.14)    6.9058                   (X_U1.53)   14.0000                       
+
+(X_U1.54)    1.0000                   (X_U1.90)    -.0749                       
+
+(X_U1.91)   40.0000                   (X_U1.92)  -40.0000                       
+
+(X_U1.99)    7.5000                   (X_U2.10)    8.3597                       
+
+(X_U2.11)   14.9200                   (X_U2.12)   15.0000                       
+
+(X_U2.13)    8.3876                   (X_U2.14)    8.3597                       
+
+(X_U2.53)   14.0000                   (X_U2.54)    1.0000                       
+
+(X_U2.90)  -40.6130                   (X_U2.91)   40.0000                       
+
+(X_U2.92)  -40.0000                   (X_U2.99)    7.5000                   
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -1.591E-03
+    V_V2        -8.412E-04
+    V_V3        -8.411E-04
+    V_V4        -4.069E-02
+    X_U1.vb      1.109E-11
+    X_U1.vc      6.501E-12
+    X_U1.ve      6.364E-12
+    X_U1.vlim   -7.492E-05
+    X_U1.vlp    -4.008E-11
+    X_U1.vln    -3.993E-11
+    X_U2.vb      1.507E-05
+    X_U2.vc      5.001E-12
+    X_U2.ve      7.864E-12
+    X_U2.vlim   -4.061E-02
+    X_U2.vlp    -8.061E-11
+    X_U2.vln     1.598E-05
+    X_U4.V1     -1.000E-12
+
+    TOTAL POWER DISSIPATION   4.02E-01  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 05/11/26 12:34:35 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-j"  [ C:\Cadence\Pspiceproject\week10\4-PSpiceFiles\SCHEMATIC1\j.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .16
+

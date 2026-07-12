@@ -1,0 +1,6 @@
+* source 3
+R_R1         N02097 N02234  820 TC=0,0 
+C_C1         0 N02113  0.1uF  TC=0,0 
+L_L1         N02234 N02113  10mH  
+V_V1         N02097 0  
++PULSE 0 1 0 1u 1u 1m 2m

@@ -1,0 +1,115 @@
+
+**** 03/23/26 01:23:25 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-wk4pre_2"  [ C:\Cadence\Pspiceproject\week4\wk4pre_2-pspicefiles\schematic1\wk4pre_2.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "wk4pre_2.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 1s 0 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source WK4PRE_2
+R_R1         N00333 N00309  100 TC=0,0 
+R_R2         N00309 N00285  470 TC=0,0 
+R_R3         N00309 N00285  560 TC=0,0 
+R_R4         N00285 N00253  100 TC=0,0 
+R_R6         N00253 N00223  330 TC=0,0 
+R_R5         N00253 N00223  330 TC=0,0 
+R_R7         N00253 N00223  330 TC=0,0 
+R_R8         N00223 0  1k TC=0,0 
+V_V1         N00333 N01662 15v
+X_U2         N01662 0 Sw_tOpen PARAMS: tOpen=0 ttran=1u Rclosed=0.01 Ropen=1Meg
+
+**** RESUMING wk4pre_2.cir ****
+.END
+
+**** 03/23/26 01:23:25 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-wk4pre_2"  [ C:\Cadence\Pspiceproject\week4\wk4pre_2-pspicefiles\schematic1\wk4pre_2.sim ] 
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U2.Smod       
+         RON     .01         
+        ROFF    1.000000E+06 
+         VON    1            
+        VOFF    0            
+
+
+**** 03/23/26 01:23:25 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-wk4pre_2"  [ C:\Cadence\Pspiceproject\week4\wk4pre_2-pspicefiles\schematic1\wk4pre_2.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N00223)    9.5813 (N00253)   10.6350 (N00285)   11.5930 (N00309)   14.0420     
+
+(N00333)   15.0000 (N01662)-95.81E-06 (X_U2.3)    1.0000 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -9.581E-03
+    X_U2.V1     -1.000E-12
+
+    TOTAL POWER DISSIPATION   1.44E-01  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 03/23/26 01:23:25 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-wk4pre_2"  [ C:\Cadence\Pspiceproject\week4\wk4pre_2-pspicefiles\schematic1\wk4pre_2.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .02
+

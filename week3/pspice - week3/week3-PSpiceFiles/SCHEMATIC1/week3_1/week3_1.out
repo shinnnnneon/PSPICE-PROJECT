@@ -1,0 +1,93 @@
+
+**** 03/16/26 17:10:49 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-week3_1"  [ C:\Cadence\SPB_17.2\week3-PSpiceFiles\SCHEMATIC1\week3_1.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "week3_1.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 1s 0 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source WEEK3
+R_R1         N00404 N00168  1k TC=0,0 
+R_R2         N00168 N00172  2k TC=0,0 
+R_R3         N00168 N00172  2k TC=0,0 
+R_R4         N00172 N00273  1k TC=0,0 
+R_R5         N00273 N00307  3k TC=0,0 
+R_R6         N00273 N00307  3k TC=0,0 
+R_R7         N00273 N00307  3k TC=0,0 
+R_R8         N00307 0  1k TC=0,0 
+V_V1         N00404 0 10V
+
+**** RESUMING week3_1.cir ****
+.END
+
+**** 03/16/26 17:10:49 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-week3_1"  [ C:\Cadence\SPB_17.2\week3-PSpiceFiles\SCHEMATIC1\week3_1.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N00168)    8.0000 (N00172)    6.0000 (N00273)    4.0000 (N00307)    2.0000     
+
+(N00404)   10.0000 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -2.000E-03
+
+    TOTAL POWER DISSIPATION   2.00E-02  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 03/16/26 17:10:49 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-week3_1"  [ C:\Cadence\SPB_17.2\week3-PSpiceFiles\SCHEMATIC1\week3_1.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =        0.00
+

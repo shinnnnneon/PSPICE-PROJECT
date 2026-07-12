@@ -1,0 +1,43 @@
+
+**** 05/24/26 22:37:47 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-se"  [ C:\Cadence\Pspiceproject\week12\3-PSpiceFiles\SCHEMATIC1\se.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "se.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.AC LIN 9900 0 11k
+-------------$
+ERROR(ORPSIM-16103): Invalid value
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source 3
+V_V1         N01235 0 DC 0Vdc AC 0.05Vac 
+L_L1         N01235 N01245  10m  
+C_C1         N01303 N01245  0.1u  TC=0,0 
+R_R1         0 N01303  10 TC=0,0 
+
+**** RESUMING se.cir ****
+.END
+

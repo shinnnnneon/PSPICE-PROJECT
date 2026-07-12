@@ -1,0 +1,5 @@
+* source 2
+C_C1         N00402 N00457  0.1u  TC=0,0 
+L_L1         N00450 N00457  10m  
+R_R1         0 N00402  10 TC=0,0 
+V_V1         N00450 0 DC 0Vdc AC 0.05Vac 

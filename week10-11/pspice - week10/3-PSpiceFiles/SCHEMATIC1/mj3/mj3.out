@@ -1,0 +1,171 @@
+
+**** 05/11/26 11:52:23 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-mj3"  [ C:\Cadence\Pspiceproject\week10\3-PSpiceFiles\SCHEMATIC1\mj3.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "mj3.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 3ms 0 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source 3
+V_V3         N02274 0 15v
+R_R2         0 N01812  1k TC=0,0 
+R_R3         N01812 N017720  1k TC=0,0 
+X_U2         N01812 N01886 N02274 0 N01882 uA741
+V_V1         N017720 0 15v
+R_Rtop         N01886 N020930  0.667k TC=0,0 
+V_V4         N020930 0 15v
+R_Rbot         0 N01886  1.33k TC=0,0 
+
+**** RESUMING mj3.cir ****
+.END
+
+**** 05/11/26 11:52:23 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-mj3"  [ C:\Cadence\Pspiceproject\week10\3-PSpiceFiles\SCHEMATIC1\mj3.sim ] 
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U2.dx         X_U2.dy         
+          IS  800.000000E-18  800.000000E-18 
+          RS    1               1.000000E-03 
+         CJO                   10.000000E-12 
+
+
+**** 05/11/26 11:52:23 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-mj3"  [ C:\Cadence\Pspiceproject\week10\3-PSpiceFiles\SCHEMATIC1\mj3.sim ] 
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U2.qx         
+               NPN             
+       LEVEL    1            
+          IS  800.000000E-18 
+          BF   93.75         
+          NF    1            
+          BR    1            
+          NR    1            
+         ISS    0            
+          RE    0            
+          RC    0            
+         CJE    0            
+         VJE     .75         
+         CJC    0            
+         VJC     .75         
+         MJC     .33         
+        XCJC    1            
+         CJS    0            
+         VJS     .75         
+          KF    0            
+          AF    1            
+          CN    2.42         
+           D     .87         
+
+
+**** 05/11/26 11:52:23 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-mj3"  [ C:\Cadence\Pspiceproject\week10\3-PSpiceFiles\SCHEMATIC1\mj3.sim ] 
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N01812)    7.5000 (N01882)     .1837 (N01886)    9.9899 (N02274)   15.0000     
+
+(X_U2.6)    1.5150 (X_U2.7)   -1.8466 (X_U2.8)   -1.8466 (X_U2.9)    0.0000     
+
+(N017720)   15.0000                   (N020930)   15.0000                       
+
+(X_U2.10)    9.3498                   (X_U2.11)   14.9200                       
+
+(X_U2.12)   15.0000                   (X_U2.13)    9.3779                       
+
+(X_U2.14)    9.3498                   (X_U2.53)   14.0000                       
+
+(X_U2.54)    1.0000                   (X_U2.90)  -40.6060                       
+
+(X_U2.91)   40.0000                   (X_U2.92)  -40.0000                       
+
+(X_U2.99)    7.5000                   
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V3        -8.411E-04
+    V_V1        -7.500E-03
+    V_V4        -7.511E-03
+    X_U2.vb      1.515E-05
+    X_U2.vc      1.382E-11
+    X_U2.ve     -4.061E-02
+    X_U2.vlim   -4.061E-02
+    X_U2.vlp    -8.061E-11
+    X_U2.vln     1.200E-05
+
+    TOTAL POWER DISSIPATION   2.78E-01  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 05/11/26 11:52:23 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-mj3"  [ C:\Cadence\Pspiceproject\week10\3-PSpiceFiles\SCHEMATIC1\mj3.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .03
+

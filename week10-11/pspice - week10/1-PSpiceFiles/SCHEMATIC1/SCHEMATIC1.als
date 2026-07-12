@@ -1,0 +1,8 @@
+.ALIASES
+X_U2            U2(+=N01641 -=N00282 V+=N001142 V-=0 OUT=N00290 ) CN @1.SCHEMATIC1(sch_1):INS94@OPAMP.uA741.Normal(chips)
+R_R2            R2(1=0 2=N00282 ) CN @1.SCHEMATIC1(sch_1):INS187@ANALOG.R.Normal(chips)
+R_R3            R3(1=N00282 2=N002220 ) CN @1.SCHEMATIC1(sch_1):INS212@ANALOG.R.Normal(chips)
+V_V1            V1(+=N002220 -=0 ) CN @1.SCHEMATIC1(sch_1):INS262@SOURCE.VDC.Normal(chips)
+V_V2            V2(+=0 -=N01641 ) CN @1.SCHEMATIC1(sch_1):INS1163@SOURCE.VSIN.Normal(chips)
+V_V3            V3(+=N001142 -=0 ) CN @1.SCHEMATIC1(sch_1):INS1475@SOURCE.VDC.Normal(chips)
+.ENDALIASES

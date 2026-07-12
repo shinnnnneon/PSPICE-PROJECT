@@ -1,0 +1,4 @@
+* source 1
+L_L1         N00069 0  10m  
+C_C1         N00129 N00069  0.1u  TC=0,0 
+V_V1         N00129 0 DC 0Vdc AC 0.05vAC 

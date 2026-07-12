@@ -1,0 +1,6 @@
+* source WEEK3_4
+R_R1         N00094 N00074  50 TC=0,0 
+R_R2         N00074 N00078  10k TC=0,0 
+R_R3         0 N00078  10k TC=0,0 
+C_C1         0 N00074  100U  TC=0,0 
+V_V1         N00094 0   STIMULUS=sin

@@ -1,0 +1,46 @@
+
+**** 05/11/26 01:54:03 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-gg"  [ C:\Cadence\Pspiceproject\week10\1-PSpiceFiles\SCHEMATIC1\gg.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "gg.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 3ms 0 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source 1
+X_U2         N00343 N00282 N00309 0 N00290 uA741
+R_Rt         N00343 N00309  1k TC=0,0 
+R_R2         0 N00282  1k TC=0,0 
+R_R3         N00282 N00309  1k TC=0,0 
+R_R4         N00290 N00294  10k TC=0,0 
+V_V1         N00309 M_UN0001 15v
+R_Rb         0 N00343  1k TC=0,0 
+
+**** RESUMING gg.cir ****
+.END
+
+ERROR(ORPSIM-15141): Less than 2 connections at node N00294.
+

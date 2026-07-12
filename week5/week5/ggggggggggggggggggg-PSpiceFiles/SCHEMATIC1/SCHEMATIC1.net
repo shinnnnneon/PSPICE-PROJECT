@@ -1,0 +1,7 @@
+* source GGGGGGGGGGGGGGGGGGG
+V_V1         N00270 0 15v
+R_R         N00270 N00246  1k TC=0,0 
+R_R2         0 N00225  1k TC=0,0 
+R_R4         N00225 N00246  1k TC=0,0 
+R_R3         0 N00201  10k TC=0,0 
+R_R1         N00201 N00246  10k TC=0,0 

@@ -1,0 +1,123 @@
+
+**** 06/07/26 22:19:43 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-1"  [ c:\cadence\pspiceproject\week14\bpfdes-pspicefiles\schematic1\1.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "1.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.AC DEC 1000 100 100k
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source BPFDES
+C_C1         N047950 N047951  0.1u  TC=0,0 
+X_U1         0 N04819 N046190 N047033 N04767 uA741
+R_R2         N047950 N04819  15k TC=0,0 
+V_V6         0 N046613 15v
+C_C2         N04779 N04715  0.001u  TC=0,0 
+R_R3         N07128 N04779  820 TC=0,0 
+V_V2         0 N047033 15v
+R_R1         N04819 N04767  47k TC=0,0 
+V_V1         N046190 0 15v
+V_V4         N045950 0 15v
+R_R4         N04779 N06455  1.5k TC=0,0 
+X_U2         0 N04779 N045950 N046613 N04715 uA741
+V_V7         N047951 0 DC 0Vdc AC 1Vac 
+X_U6         N04767 N06380 N054530 N054873 N06141 uA741
+V_V8         N054530 0 15v
+V_V9         0 N054873 15v
+X_U7         N06141 N06896 N056600 N056943 N06916 uA741
+V_V10         N056600 0 15v
+V_V11         0 N056943 15v
+V_V12         N07457 0 15v
+X_U8         N06916 N07140 N07457 N058303 N07128 uA741
+V_V13         0 N058303 15v
+R_R5         0 N06380  10k TC=0,0 
+R_R6         0 N06896  56k TC=0,0 
+R_R7         0 N07140  10k TC=0,0 
+R_R8         N06380 N06141  15k TC=0,0 
+R_R9         N06896 N06916  100k TC=0,0 
+R_R10         N07140 N07128  10k TC=0,0 
+R_R11         N06455 N04715  100 TC=0,0 
+
+**** RESUMING 1.cir ****
+.END
+
+ERROR -- EVALUATION VERSION analog Node Limit (75 Nodes) Exceeded!
+
+
+
+
+ABORTING SIMULATION
+**** 06/07/26 22:19:43 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-1"  [ c:\cadence\pspiceproject\week14\bpfdes-pspicefiles\schematic1\1.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+Node counts:
+  Top level (NUNODS)                =          24
+  External (NCNODS)                 =          99
+  Total (NUMNOD)                    =          99
+
+Total device count (NUMEL)          =         174
+  Capacitors (C)                    =          12
+  Diodes (D)                        =          25
+  VCVS (E)                          =           5
+  CCCS (F)                          =           5
+  VCCS (G)                          =          10
+  CCVS (H)                          =           5
+  Current Sources (I)               =           5
+  BJTs (Q)                          =          10
+  Resistors (R)                     =          56
+  Voltage Sources (V)               =          41
+
+Number of subcircuits (X)           =           5
+
+Analysis statistics:
+  No. total time points (NUMTTP)    =           0
+  No. rejected time points (NUMRTP) =           0
+  No. iterations (NUMNIT)           =           0
+
+Load Threads                        =           1
+
+Runtime statistics:                       Seconds      Iterations
+  Readin                            =         .02
+  General setup                     =        0.00
+  CMI setup                     =        0.00
+  Setup                             =        0.00
+  DC sweep                          =        0.00               0
+  Bias point                        =        0.00               0
+  AC and noise                      =        0.00               0
+  Total transient analysis          =        0.00
+  Output                            =        0.00
+  Overhead                          =        0.00
+  Total job time                    =         .02
+

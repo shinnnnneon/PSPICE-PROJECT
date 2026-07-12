@@ -1,0 +1,94 @@
+
+**** 03/23/26 00:07:26 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-wk3mkr"  [ C:\Cadence\Pspiceproject\week3\wk3mk-PSpiceFiles\SCHEMATIC1\wk3mkr.sim ] 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "wk3mkr.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\Indre\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.AC LIN 1k 1 1k
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source WK3MK
+R_R1         N00267 N00319  1k TC=0,0 
+R_R2         N00267 N00308  1k TC=0,0 
+R_R3         N00267 N00298  1k TC=0,0 
+L_L1         N00319 N00323  100uH  
+L_L2         N00308 N00312  100uH  
+L_L3         N00298 N00304  100uH  
+C_C1         N00323 0  1n  TC=0,0 
+C_C2         N00312 0  1n  TC=0,0 
+C_C3         N00304 0  1n  TC=0,0 
+V_V1         N00267 0 DC 0Vdc AC 1Vac 
+
+**** RESUMING wk3mkr.cir ****
+.END
+
+**** 03/23/26 00:07:26 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-wk3mkr"  [ C:\Cadence\Pspiceproject\week3\wk3mk-PSpiceFiles\SCHEMATIC1\wk3mkr.sim ] 
+
+
+ ****     SMALL SIGNAL BIAS SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(N00267)    0.0000 (N00298)    0.0000 (N00304)    0.0000 (N00308)    0.0000     
+
+(N00312)    0.0000 (N00319)    0.0000 (N00323)    0.0000 
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1         0.000E+00
+
+    TOTAL POWER DISSIPATION   0.00E+00  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 03/23/26 00:07:26 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-wk3mkr"  [ C:\Cadence\Pspiceproject\week3\wk3mk-PSpiceFiles\SCHEMATIC1\wk3mkr.sim ] 
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .02
+

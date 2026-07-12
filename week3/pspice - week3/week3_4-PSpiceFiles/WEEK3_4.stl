@@ -1,0 +1,13 @@
+* C:\CADENCE\SPB_17.2\week3_4-PSpiceFiles\WEEK3_4.stl written on Mon Mar 16 18:39:47 2026
+* by Stimulus Editor -- Lite Version 17.2.0
+;!Stimulus Get
+;! sin Analog
+;!Ok
+;!Plot Axis_Settings
+;!Xrange 0s 4s
+;!Yrange -30 30
+;!AutoUniverse
+;!XminRes 1ns
+;!YminRes 1n
+;!Ok
+.STIMULUS sin SIN( 0 30 4 0 3 0 )
